@@ -1,0 +1,1 @@
+The _Shortcode Alias API_ is a WordPress plugin which enables the ability to create powerful shortcode aliases.
