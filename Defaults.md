@@ -50,3 +50,7 @@ array(
 	'override'=> '', // override the shortcode-passed value completely with this
 )
 ```
+
+***
+
+> Defaults are applied using the [[provided filters|hooks]] made available for every shortcode alias.
